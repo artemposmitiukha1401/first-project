@@ -1,0 +1,70 @@
+.productCard {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 1rem;
+  width: 15rem;
+  border: 0.1rem solid grey;
+  justify-content: left;
+  background-color: white;
+  transition: 0.1s ease-in-out all;
+}
+
+.productCard > div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.productCard:hover {
+  transform: scale(1.1);
+  z-index: 999;
+}
+
+.productImg {
+  width: 100%;
+  height: 20rem;
+  object-fit: contain;
+}
+
+.icon {
+  width: 2rem;
+}
+
+.no {
+  display: none;
+}
+
+.no > p {
+  display: none;
+}
+
+.no > img {
+  display: none;
+}
+
+.smartDelivery > p {
+  color: green;
+}
+
+.like,
+.compare {
+  width: 2rem;
+}
+
+.sale {
+  width: 3.5rem;
+  position: absolute;
+  top: 18rem;
+}
+
+.actions {
+  display: flex;
+  flex-direction: column;
+  width: 4rem;
+  gap: 0.5rem;
+  position: absolute;
+  justify-content: end;
+  align-items: end;
+  right: 0.5rem;
+}

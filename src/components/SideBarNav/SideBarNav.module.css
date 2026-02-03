@@ -1,0 +1,16 @@
+#sidebarNav {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  width: 30%;
+  align-items: start;
+  border: 0.1rem solid black;
+  border-radius: 1rem;
+  padding: 2rem;
+  margin-top: 2rem;
+  height: fit-content;
+}
+
+.categorySwitch {
+  width: 100%;
+}
